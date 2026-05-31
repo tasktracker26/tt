@@ -8,7 +8,7 @@ This privacy policy explains what information the extension uses, how it is used
 
 ## Information the Extension Uses
 
-Task Tracker Overlay reads task information that is currently visible on the active webpage after the user clicks the extension icon. This may include visible task rows such as:
+Task Tracker reads task information that is currently visible on the active webpage after the user clicks the extension icon. This may include visible task rows such as:
 
 - Task names or task IDs
 - Task dates
@@ -18,7 +18,7 @@ The extension uses this visible webpage content only to calculate estimated task
 
 ## Information Stored Locally
 
-Task Tracker Overlay may save the following settings locally in the user’s browser:
+Task Tracker may save the following settings locally in the user’s browser:
 
 - Hourly rate
 - Weekly goal
@@ -30,7 +30,7 @@ This information is stored using the browser’s local storage and remains on th
 
 ## Information Not Collected
 
-Task Tracker Overlay does not collect, transmit, sell, or share user data.
+Task Tracker does not collect, transmit, sell, or share user data.
 
 The extension does not collect:
 
@@ -45,19 +45,19 @@ The extension does not collect:
 
 ## Data Sharing
 
-Task Tracker Overlay does not send user data to any external servers.
+Task Tracker does not send user data to any external servers.
 
 The extension does not sell, rent, transfer, or share user data with third parties.
 
 ## Remote Code and Analytics
 
-Task Tracker Overlay does not use remote hosted code.
+Task Tracker does not use remote hosted code.
 
 The extension does not use external analytics, advertising trackers, or third-party tracking services.
 
 ## CSV Exports
 
-Task Tracker Overlay allows users to download CSV files based on visible task data. CSV files are created locally in the browser and downloaded directly to the user’s device.
+Task Tracker allows users to download CSV files based on visible task data. CSV files are created locally in the browser and downloaded directly to the user’s device.
 
 ## Data Retention and Deletion
 
@@ -67,4 +67,4 @@ Users can remove the extension at any time through Chrome’s extension settings
 
 ## Purpose of Data Use
 
-Task Tracker Overlay uses visible webpage content only for its single purpose: providing a local overlay that estimates task hours, goal progress, pay period totals, estimated pay, and CSV exports.
+Task Tracker uses visible webpage content only for its single purpose: providing a local overlay that estimates task hours, goal progress, pay period totals, estimated pay, and CSV exports.
